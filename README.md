@@ -62,3 +62,4 @@ Set your document bleed and margin guides correctly on the first save, before pl
 Affinity Publisher is a trademark of Serif Europe Ltd. This page is an independent write up and is not affiliated with or endorsed by the vendor. Behaviour can differ between versions, so check the release notes for your build.
 
 <!-- m:bdfd8b6529 -->
+
